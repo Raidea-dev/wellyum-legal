@@ -103,7 +103,7 @@
 </head>
 <body>
     <h1>Terms of Service</h1>
-    <p class="last-updated">Last Updated: May 6, 2026</p>
+    <p class="last-updated">Last Updated: October 26, 2026</p>
 
     <p>Welcome to Wellyum ("the App", "we", "us", or "our"), operated by Raidea LLC. By downloading, accessing, or using Wellyum, you agree to be bound by these Terms of Service ("Terms"). Please read them carefully before using our services.</p>
 
@@ -129,7 +129,7 @@
     <ul>
         <li>Importing recipes from URLs, photos of recipe pages, photos of prepared dishes (where AI infers a recipe from a meal photo), or manual text entry</li>
         <li>AI-powered ingredient swap suggestions to reduce calorie content</li>
-        <li>Recipe storage and organization</li>
+        <li>Recipe storage and organization on your device</li>
         <li>Estimated calorie reduction calculations</li>
     </ul>
     <p><strong>Wellyum is provided for informational and entertainment purposes only.</strong> It is not a medical device, nutritional counseling service, or dietary planning tool.</p>
@@ -138,7 +138,8 @@
     <p>The App integrates with third-party services to provide and improve our offerings. These include:</p>
     <ul>
         <li><strong>AI Processing:</strong> Recipe analysis and modification powered by Anthropic (Claude) AI services.</li>
-        <li><strong>Firebase/Google Cloud:</strong> Authentication, data storage, and cloud infrastructure.</li>
+        <li><strong>Cloud hosting (Railway):</strong> Runs the server that processes recipe conversions.</li>
+        <li><strong>Apple:</strong> App Store subscriptions and App Attest app-integrity checks.</li>
     </ul>
     <p>By using Wellyum, you acknowledge and consent to the data practices of these third-party services as described in our Privacy Policy.</p>
 
@@ -318,34 +319,42 @@
     </ul>
 
     <h2>9. Subscription and Payments</h2>
-    <h3>9.1 Free Features</h3>
-    <p>Certain features may be available without a subscription. These features are subject to change at any time.</p>
+    <h3>9.1 What Requires a Subscription</h3>
+    <p>Converting recipes requires an active free trial or paid subscription. Recipes already saved on your device remain available without a subscription. Features available without a subscription may change at any time.</p>
 
     <h3>9.2 Subscription Terms</h3>
     <ul>
-        <li>Subscriptions are billed on a recurring basis as specified at the time of purchase</li>
-        <li>Payments are processed through Apple App Store</li>
-        <li>You may cancel your subscription at any time through your device's subscription settings</li>
-        <li>Cancellation takes effect at the end of the current billing period</li>
-        <li>No refunds are provided for partial subscription periods</li>
-        <li>We reserve the right to change subscription pricing with reasonable notice</li>
+        <li>Subscriptions are billed through your Apple ID on a recurring basis at the price and period shown in the App at the time of purchase</li>
+        <li>If a free trial is offered, it automatically becomes a paid subscription at the end of the trial unless you cancel at least 24 hours before the trial ends</li>
+        <li>Subscriptions renew automatically unless cancelled at least 24 hours before the end of the current period</li>
+        <li>You may manage or cancel your subscription at any time in your device's Settings &rarr; [your name] &rarr; Subscriptions; cancellation takes effect at the end of the current period</li>
+        <li>Refunds are handled by Apple under its policies; we do not provide refunds for partial periods</li>
+        <li>We may change subscription pricing with reasonable notice, as permitted by Apple</li>
     </ul>
 
     <h3>9.3 Usage Limits</h3>
-    <p>Subscribed users receive a monthly allotment of recipe conversions. Unused conversions do not roll over. We reserve the right to modify usage limits with notice.</p>
+    <ul>
+        <li><strong>Paid subscription:</strong> up to 100 AI recipe conversions per billing period</li>
+        <li><strong>Free trial:</strong> up to 10 AI recipe conversions during the trial</li>
+        <li>Conversions that fail, or where the content is not recognized as a recipe, do not count toward these limits</li>
+        <li>Unused conversions do not roll over</li>
+        <li>To keep the service fair and prevent abuse, we may also apply daily and rate limits</li>
+        <li>If a limit is reached or our AI service is unavailable, the App may instead convert recipes using processing on your device, which may be less detailed</li>
+        <li>We may change these limits with reasonable notice in the App</li>
+    </ul>
 
     <h2>10. Intellectual Property</h2>
     <h3>10.1 Our Content</h3>
     <p>All content, features, and functionality of Wellyum (including design, text, graphics, logos, and software) are owned by Raidea LLC and protected by intellectual property laws.</p>
 
     <h3>10.2 User Content</h3>
-    <p>You retain ownership of recipes you create or import. By using Wellyum, you grant us a non-exclusive, worldwide, royalty-free license to store, process, and display your content for the purpose of providing our services.</p>
+    <p>You retain ownership of recipes you create or import. By using Wellyum, you grant us a non-exclusive, worldwide, royalty-free license to process your content (including sending it to our AI provider) solely to provide the conversions you request. Saved recipes are stored on your device, not by us.</p>
 
     <h3>10.3 Third-Party Recipes</h3>
     <p>When importing recipes from external sources, you are responsible for ensuring you have the right to use and modify that content.</p>
 
-    <h2>11. Account Termination</h2>
-    <p>We reserve the right to suspend or terminate your account at any time, with or without notice, for any reason, including if you:</p>
+    <h2>11. Suspension of Access</h2>
+    <p>Wellyum does not use accounts. We reserve the right to suspend or block access to the App's online features for a device or subscription at any time, with or without notice, including if you:</p>
     <ul>
         <li>Violate these Terms of Service</li>
         <li>Engage in fraudulent, illegal, or harmful activity</li>
@@ -357,7 +366,7 @@
     <p>Your privacy is important to us. Please review our Privacy Policy, which explains how we collect, use, and protect your information. By using Wellyum, you consent to our collection and use of information as described in the Privacy Policy.</p>
 
     <h2>13. Modifications to Terms</h2>
-    <p>We may update these Terms at any time. We will notify you of material changes through the App or via email. Your continued use of Wellyum after changes are posted constitutes acceptance of the updated Terms. If you do not agree to the updated Terms, you must stop using the App.</p>
+    <p>We may update these Terms at any time. We will notify you of material changes through the App. Your continued use of Wellyum after changes are posted constitutes acceptance of the updated Terms. If you do not agree to the updated Terms, you must stop using the App.</p>
 
     <h2>14. Governing Law and Jurisdiction</h2>
     <p>These Terms shall be governed by and construed in accordance with the laws of the State of California, United States, without regard to conflict of law principles. You agree to submit to the exclusive jurisdiction of the courts located in California for any disputes arising from these Terms or your use of the App.</p>
